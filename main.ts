@@ -1,3 +1,4 @@
+// The embedded CALL constant is the entry text written to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const CALL =
